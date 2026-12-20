@@ -1,0 +1,57 @@
+[
+  {
+    "text": "Hello, how are you today?",
+    "lang": "en-US",
+    "voice": "flite-slt",
+    "cache_key": "ce7b9a29155a58fd4ca9b03ceae49cc06501a3aa7743d8b44de03c310926bd89",
+    "object_path": "audio/en-US/ce/7b/ce7b9a29155a58fd4ca9b03ceae49cc06501a3aa7743d8b44de03c310926bd89.opus",
+    "file": "examples/audio/ce7b9a29155a58fd.opus",
+    "duration_seconds": 2.0065,
+    "bytes": 6002,
+    "sha256": "bbcd56570b9447259f16497cbfd698f909544cb71a185420aee49db816ed8b10"
+  },
+  {
+    "text": "I would like to learn English step by step.",
+    "lang": "en-US",
+    "voice": "flite-slt",
+    "cache_key": "27eb659ec9d8050d3843f4c0153849d333ecf7ddedb4853b587b96fe8c4cf555",
+    "object_path": "audio/en-US/27/eb/27eb659ec9d8050d3843f4c0153849d333ecf7ddedb4853b587b96fe8c4cf555.opus",
+    "file": "examples/audio/27eb659ec9d8050d.opus",
+    "duration_seconds": 2.7315,
+    "bytes": 8178,
+    "sha256": "17a218f5b44d810e8905eaa8ebba03996c826563661e634bc43c1877b3108df4"
+  },
+  {
+    "text": "The journey begins with a single word.",
+    "lang": "en-US",
+    "voice": "flite-slt",
+    "cache_key": "b8f3f1f8ab52c0535f0ecfb2feb58297d62aa3f26b5f4c15b9663d88fea2d247",
+    "object_path": "audio/en-US/b8/f3/b8f3f1f8ab52c0535f0ecfb2feb58297d62aa3f26b5f4c15b9663d88fea2d247.opus",
+    "file": "examples/audio/b8f3f1f8ab52c053.opus",
+    "duration_seconds": 2.0765,
+    "bytes": 6288,
+    "sha256": "38cf2784e9d57e7d645674d4e5a189031e1843f611a70222f7f0837f2f297b74"
+  },
+  {
+    "text": "Practice makes progress, not perfection.",
+    "lang": "en-US",
+    "voice": "flite-slt",
+    "cache_key": "4be59bf72ce52f24623806800c5ac35eb491756c8960fa6a95cc7da0b91decdd",
+    "object_path": "audio/en-US/4b/e5/4be59bf72ce52f24623806800c5ac35eb491756c8960fa6a95cc7da0b91decdd.opus",
+    "file": "examples/audio/4be59bf72ce52f24.opus",
+    "duration_seconds": 3.0115,
+    "bytes": 9118,
+    "sha256": "0bfb28c963c2385a7924154cd95f009fafbbf0d06a558e240976e7eec30fac6f"
+  },
+  {
+    "text": "Where is the nearest train station?",
+    "lang": "en-US",
+    "voice": "flite-slt",
+    "cache_key": "1242f4d7e90a1c5a6f7ba461ab7cb1e7eccc18f9b15e56625a043a61f5cd82d9",
+    "object_path": "audio/en-US/12/42/1242f4d7e90a1c5a6f7ba461ab7cb1e7eccc18f9b15e56625a043a61f5cd82d9.opus",
+    "file": "examples/audio/1242f4d7e90a1c5a.opus",
+    "duration_seconds": 2.2315,
+    "bytes": 6613,
+    "sha256": "6bbe5085db57a22a3e3f6a9608be250485b1a5a9bdc1d2a46fdc1428529663a6"
+  }
+]

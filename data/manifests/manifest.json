@@ -1,0 +1,47 @@
+{
+  "project": "fluentpath-modern",
+  "version": "0.1.0",
+  "targets": {
+    "words_translated_ar": 1000000,
+    "sentences_translated_ar": 10000000
+  },
+  "legacy_audit": {
+    "vocab_records": 1000000,
+    "vocab_empty_translations": 999920,
+    "sentence_pairs": 9000000,
+    "sentence_authentic_labeled": 12573,
+    "sentence_template_generated": 8987427
+  },
+  "shards": [
+    {
+      "file": "data/processed/freedict-eng-ara.jsonl.gz",
+      "kind": "words",
+      "source": "FreeDict eng-ara (Arabeyes.org)",
+      "license": "GPL-2.0-or-later",
+      "category": "open_dictionary_translated",
+      "records": 87424,
+      "gzip_bytes": 3174680,
+      "sha256": "db989d0ef6a3098bc4b0f616570315e5fcbddb1a624bf050297a09e0f29fbebf"
+    },
+    {
+      "file": "data/processed/legacy-authentic-sentences.jsonl.gz",
+      "kind": "sentences",
+      "source": "legacy FluentPath-data (provenance unverified)",
+      "license": "UNVERIFIED",
+      "category": "authentic_unverified_provenance",
+      "records": 12525,
+      "gzip_bytes": 848261,
+      "sha256": "19931b443dfa88c9cc687a5cb868c2b283db26557a19c3360764d822cc8892b9"
+    },
+    {
+      "file": "data/processed/unpc-en-ar-1m.jsonl.gz",
+      "kind": "sentences",
+      "source": "United Nations Parallel Corpus v1.0 via OPUS",
+      "license": "Public domain with United Nations acknowledgement",
+      "category": "authentic_formal_un",
+      "records": 999981,
+      "gzip_bytes": 220445074,
+      "sha256": "af8e5e170f49c321f087bf8c24b26a51d36d8f13261867f5497bdb4d7ff2cfb2"
+    }
+  ]
+}

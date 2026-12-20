@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+data/raw/
+data/processed/*.jsonl.gz
+data/processed/*.db
+!data/processed/.gitkeep
+.DS_Store

@@ -1,5 +1,34 @@
 # Status and audit findings
 
+## Learning database v1 (quality-first)
+
+Built from existing local shards plus small open profile lists; no large
+download and no proprietary app/deck content.
+
+- Core words/phrases: **2,600**; with linked examples:
+  **2,318 (89.15%)**.
+- Word levels: {'A1': 965, 'A2': 840, 'B1': 661, 'B2': 131, 'C1': 3}. Matched headwords use
+  CEFR-J Vocabulary Profile 1.5 / Octanove C1-C2 1.0; unmatched items retain
+  a labeled heuristic estimate.
+- Sentence practice cards: **10,718** unique English
+  sentences (1–12 words), levels {'A1': 5424, 'A2': 3920, 'B1': 1165, 'B2': 209}.
+  Sentence levels are profile-informed heuristics, not certified CEFR.
+- NGSL rank present for 2,034 core words;
+  CEFR profile present for 2,391.
+- Decks: 42 starter/level/topic decks.
+- Every word/sentence has a stable ID, topic tags where defensible,
+  on-demand audio text/cache key, and FSRS-compatible SRS state fields.
+- Legacy sentences remain provenance-unverified and are marked
+  personal-learning/review only (`publishable: false`).
+
+Coverage gaps: 282 core words have no short
+local example yet; topic tagging is keyword/example-inherited and incomplete;
+FreeDict senses can be archaic or ambiguous; part of speech is unknown for a
+small remainder. Next best step: obtain a licensed learner sentence corpus
+(Tatoeba with attribution, or verify legacy provenance), then human-review
+the top 1,000 words/examples and fill missing examples.
+
+
 ## Legacy FluentPath-data audit (full download audit, parent context)
 
 Vocabulary:
@@ -63,24 +92,21 @@ into a production product without checking their terms.
 
 ## Blockers
 
-1. **Repository**: `fluentpath-modern` does not exist yet and the GitHub
-   integration cannot create repositories (403). The user must create the
-   empty repo and select it for the Muse GitHub App before anything can be
-   pushed. Old repos were not modified.
-2. **Vocabulary translations**: no legally clean open dataset has 1M distinct
-   English words with reliable Arabic translations. FreeDict gives 87,424;
-   Wiktionary/Kaikki and Arabic WordNet can add more (share-alike shards).
-   Realistic open-dictionary coverage is ~100k–150k headwords. The remainder
-   needs machine translation + human review, clearly labeled.
-3. **Sentences**: reaching 10M *authentic* pairs requires importing UNPC
-   (~18.5M AR–EN aligned lines, formal UN domain) and/or other licensed
-   corpora, with heavy filtering. Counting the 9M legacy template sentences
-   toward 10M is only honest if they are labeled template-generated practice
-   material, separate from authentic data.
-4. **Audio**: 10M stored clips are feasible in object storage
-   (~0.13 TB at 24 kbps Opus, 4s average) but generation, QA, and CDN egress
-   are the real costs. On-demand TTS + cache is recommended; see
-   `docs/ARCHITECTURE.md`.
+1. **Repository/data hosting**: code/docs/manifests can live in
+   `fluentpath-modern`; generated data shards and audio belong in object
+   storage or release assets, not ordinary Git history. Old repos were not
+   modified.
+2. **Vocabulary quality**: prioritize NGSL/CEFR usefulness and reviewed
+   Arabic senses over count. Wiktionary/Kaikki and Open English WordNet can
+   add POS, senses, forms, IPA, synonyms and collocations in license-separated
+   shards; Arabic meanings still need review.
+3. **Sentences**: replace or verify the provenance-unverified legacy shard
+   with Tatoeba (CC BY 2.0 FR, attribution) or another licensed learner
+   corpus. UNPC stays a formal reference, not core examples. Template
+   sentences, if ever used, stay separately labeled.
+4. **Audio**: prefer exact-text human clips where licensed (Common Voice
+   CC0), then licensed on-demand TTS + cache. LibriSpeech (CC BY 4.0) is a
+   listening reference, not a word-pronunciation dictionary.
 5. **Provenance**: legacy "Authentic" sentences are likely Tatoeba-derived
    (CC BY 2.0 FR) but this is unverified; confirm before redistribution and
    restore attribution.

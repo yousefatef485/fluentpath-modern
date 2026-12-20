@@ -1,10 +1,8 @@
 {
   "project": "fluentpath-modern",
   "version": "0.1.0",
-  "targets": {
-    "words_translated_ar": 1000000,
-    "sentences_translated_ar": 10000000
-  },
+  "goal": "Practical learning usefulness over raw volume; no fixed million/10M target.",
+  "learning_v1_manifest": "data/manifests/learning-v1.json",
   "legacy_audit": {
     "vocab_records": 1000000,
     "vocab_empty_translations": 999920,
@@ -22,6 +20,26 @@
       "records": 87424,
       "gzip_bytes": 3174680,
       "sha256": "db989d0ef6a3098bc4b0f616570315e5fcbddb1a624bf050297a09e0f29fbebf"
+    },
+    {
+      "file": "data/processed/learning-sentences-v1.jsonl.gz",
+      "kind": "learning_sentences",
+      "source": "legacy FluentPath-data (provenance unverified), filtered for learning",
+      "license": "UNVERIFIED - personal learning/review only",
+      "category": "sentence_practice_provenance_unverified",
+      "records": 10718,
+      "gzip_bytes": 1966062,
+      "sha256": "d4af233f0af851d174ebc06c32576fd333f414400f4ca7d9b77126f50d3be956"
+    },
+    {
+      "file": "data/processed/learning-words-v1.jsonl.gz",
+      "kind": "learning_words",
+      "source": "NGSL 1.2 + CEFR-J/Octanove profiles + FreeDict + Fluentpath curated glosses",
+      "license": "Mixed: CC BY-SA 4.0 profile adaptations, CEFR-J citation, GPL-2.0-or-later FreeDict; see data/manifests/learning-v1.json",
+      "category": "quality_first_core_vocabulary",
+      "records": 2600,
+      "gzip_bytes": 789700,
+      "sha256": "4b0d10225ce3b7d8b75501792d49737564ed200e2e281c5aa9e94ce0692609b0"
     },
     {
       "file": "data/processed/legacy-authentic-sentences.jsonl.gz",

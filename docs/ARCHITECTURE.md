@@ -32,7 +32,7 @@ Shard rules:
 
 ## Audio: on-demand TTS + cache (recommended)
 
-Do not pre-generate 10M clips up front. Instead:
+Do not pre-generate clips for the whole corpus up front. Instead:
 
 1. Client requests audio for a sentence ID.
 2. API computes cache key = SHA-256(normalized text, lang, voice, speed, format).
@@ -71,3 +71,25 @@ no-contact/no-support direction. Integration path:
 3. Counters in the UI read from the manifest categories (curated / dictionary
    / machine-translated / authentic / template / audio-cached), never a
    single inflated number.
+
+
+## Learning database v1 design
+
+The v1 spine follows established, reusable learning-data practice without
+copying proprietary app content:
+
+- **Frequency first**: NGSL 1.2 rank/SFI prioritizes words learners meet
+  most; local sentence frequency breaks ties toward conversational use.
+- **Level profile**: CEFR-J (A1–B2) and Octanove (C1–C2) assign level/POS
+  where matched. Sentence difficulty combines length, token rarity, mean
+  profile level, NGSL coverage, and clause markers; it remains an estimate.
+- **Context before isolation**: each core word links up to three short
+  translated examples and up to five attested collocations when available.
+- **Retrieval + spacing**: records carry FSRS-compatible state
+  (stability, difficulty, reps, lapses, due date, 90% retention target),
+  daily new-card caps, interleaved topic decks, and audio shadowing prompts.
+- **Audio metadata**: exact-text Common Voice CC0 clips are preferred when
+  available; otherwise licensed TTS is synthesized on demand and cached by
+  content hash. LibriSpeech is only a long-form listening reference.
+- **Provenance in every record**: source, license, attribution, review
+  status, and publishability travel with the data, not just the manifest.

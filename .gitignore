@@ -6,3 +6,4 @@ data/processed/*.jsonl.gz
 data/processed/*.db
 !data/processed/.gitkeep
 .DS_Store
+data/processed/learning-decks-v1.json

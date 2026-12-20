@@ -1,0 +1,121 @@
+{
+  "project": "fluentpath-modern",
+  "dataset": "learning-v1",
+  "goal": "Practical English learning for an Arabic speaker: useful vocabulary, understandable translated examples, levels/topics, on-demand audio and spaced repetition. No fixed million/10M target.",
+  "inputs": {
+    "dictionary_records": 87424,
+    "sentence_filter": {
+      "source_records": 12525,
+      "kept_unique_english": 10718,
+      "rejected_reason_counts": {
+        "length_ratio_suspicious": 14,
+        "missing_arabic": 1,
+        "mostly_uppercase": 1,
+        "proper_name_heavy": 67,
+        "too_long_for_v1": 6,
+        "url_or_long_number": 41,
+        "word_count_outside_1_12": 157
+      }
+    },
+    "unpc_core_use": "excluded from core examples; formal reference only",
+    "ngsl_lemmas_loaded": 2809,
+    "cefr_profile_headwords_loaded": 8845,
+    "words_with_ngsl_rank": 2034,
+    "words_with_cefr_profile": 2391
+  },
+  "counts": {
+    "words": 2600,
+    "words_with_examples": 2318,
+    "word_example_coverage_percent": 89.15,
+    "sentences": 10718,
+    "decks": 42,
+    "deck_items": 24460
+  },
+  "words_by_level_estimate": {
+    "A1": 965,
+    "A2": 840,
+    "B1": 661,
+    "B2": 131,
+    "C1": 3
+  },
+  "sentences_by_level_estimate": {
+    "A1": 5424,
+    "A2": 3920,
+    "B1": 1165,
+    "B2": 209
+  },
+  "words_by_topic": {
+    "actions_movement": 124,
+    "family_people": 48,
+    "feelings_opinions": 71,
+    "food_drink": 43,
+    "greetings_social": 47,
+    "health_body": 27,
+    "home_daily_life": 39,
+    "nature_animals": 33,
+    "school_learning": 36,
+    "shopping_services": 41,
+    "technology_communication": 24,
+    "time_weather": 62,
+    "travel_places": 28,
+    "work_money": 37
+  },
+  "sentences_by_topic": {
+    "actions_movement": 1652,
+    "family_people": 709,
+    "feelings_opinions": 1385,
+    "food_drink": 405,
+    "greetings_social": 596,
+    "health_body": 347,
+    "home_daily_life": 578,
+    "nature_animals": 237,
+    "school_learning": 633,
+    "shopping_services": 562,
+    "technology_communication": 206,
+    "time_weather": 860,
+    "travel_places": 442,
+    "work_money": 440
+  },
+  "words_by_review_status": {
+    "curated_unreviewed": 306,
+    "dictionary_unreviewed": 2294
+  },
+  "sentences_by_review_status": {
+    "personal_learning_review_required": 10718
+  },
+  "files": [
+    {
+      "file": "data/processed/learning-words-v1.jsonl.gz",
+      "records": 2600,
+      "raw_bytes": 9237598,
+      "gzip_bytes": 789700,
+      "sha256": "4b0d10225ce3b7d8b75501792d49737564ed200e2e281c5aa9e94ce0692609b0"
+    },
+    {
+      "file": "data/processed/learning-sentences-v1.jsonl.gz",
+      "records": 10718,
+      "raw_bytes": 24265584,
+      "gzip_bytes": 1966062,
+      "sha256": "d4af233f0af851d174ebc06c32576fd333f414400f4ca7d9b77126f50d3be956"
+    },
+    {
+      "file": "data/processed/learning-decks-v1.json",
+      "bytes": 862251,
+      "sha256": "2a9813f8b74c773f06fa4c23493991ba2a6bb335aacc2f79492b741b52605900"
+    },
+    {
+      "file": "data/processed/fluentpath-learning-v1.db",
+      "bytes": 61235200,
+      "sha256": "545b2bedf498b489370953db9a1baec66b63a8e51971eb3a524b07c21bb43247"
+    }
+  ],
+  "limitations": [
+    "CEFR labels are heuristic estimates, not certified assignments.",
+    "FreeDict translations are dictionary-unreviewed and sometimes archaic or sense-ambiguous.",
+    "Legacy sentences are provenance-unverified and marked personal-learning/review only; do not publish as-is.",
+    "Topic tags are keyword-based and incomplete; untagged does not mean off-topic.",
+    "Audio clips are not pre-generated; records carry on-demand TTS text and cache keys.",
+    "UNPC formal sentences are excluded from core learning examples."
+  ],
+  "next_best_expansion": "Replace/verify legacy sentence provenance with a licensed learner corpus (e.g. Tatoeba with attribution), then human-review the top 1,000 words and their examples."
+}

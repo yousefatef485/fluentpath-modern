@@ -6,22 +6,45 @@ repositories; nothing here modifies or pushes to them.
 
 ## Goal and honest status
 
-Target: 1,000,000 English words with Arabic translations, 10,000,000
-English sentences translated to Arabic, and audio for sentences.
+Fluentpath is a practical English-learning database for an Arabic speaker.
+There is **no fixed million-word or 10-million-sentence target**: useful
+vocabulary, understandable translated examples, level/topic organization,
+audio, and spaced repetition matter more than raw volume.
 
-**This target is not yet met.** Verified so far:
+### Learning database v1 (built locally)
+
+| Dataset | Count | Notes |
+| --- | ---: | --- |
+| Core words/phrases | 2,600 | NGSL frequency + CEFR-J/Octanove profile + local example frequency; Arabic meanings from a small curated layer and FreeDict. |
+| Words with 1–3 linked examples | 2,318 (89.15%) | Short EN–AR examples; no invented examples. |
+| Sentence practice cards | 10,718 | 1–12 words, easiest first, topic/difficulty tags, FSRS-ready state and on-demand audio keys. |
+| Study decks | 42 | Starter queues plus level and topic decks for words and sentences. |
+
+Outputs (git-ignored generated data): `learning-words-v1.jsonl.gz`,
+`learning-sentences-v1.jsonl.gz`, `learning-decks-v1.json`, and
+`fluentpath-learning-v1.db` in `data/processed/`. The tracked manifest is
+`data/manifests/learning-v1.json`.
+
+Important honesty limits: CEFR-J/Octanove levels are profile assignments for
+matched headwords, while sentence levels and unmatched words are heuristic
+estimates. FreeDict meanings are dictionary-unreviewed. Legacy sentences are
+provenance-unverified and marked **personal-learning/review only, not
+publishable as-is**. UNPC formal sentences are excluded from core examples.
+
+### Source shards behind v1
 
 | Dataset | Verified count | Notes |
 | --- | ---: | --- |
-| Legacy vocab records | 1,000,000 | 999,920 empty translations; later chunks contain Arabic words, so this is not 1M translated English words. |
-| Legacy sentence pairs | 9,000,000 | Unique EN–AR pairs, but only 12,573 labeled Authentic; the rest are template-generated practice sentences. All are labeled B1, which is not credible as a level assignment. |
-| Legacy authentic sentences extracted | 12,525 unique | Provenance unverified; do not redistribute until confirmed. |
-| FreeDict EN–AR headwords | 87,424 | Parsed locally; GPL-2.0-or-later shard, kept license-separated. |
-| UNPC EN–AR sentences imported | 999,981 | Filtered/deduped authentic formal UN sentences; public domain with UN acknowledgement. Not conversational learner material. |
-| Audio sample batch | 5 clips | Pipeline proof with ffmpeg/libflite; production voice still to be chosen. |
+| Legacy vocab records | 1,000,000 | 999,920 empty translations; not 1M translated English words. |
+| Legacy sentence pairs | 9,000,000 | Only 12,573 labeled Authentic; the rest template-generated. |
+| Legacy authentic sentences extracted | 12,525 unique | Provenance unverified; filtered to 10,718 unique practice cards in v1. |
+| FreeDict EN–AR headwords | 87,424 | GPL-2.0-or-later, license-separated. |
+| NGSL 1.2 lemmas | 2,809 | Frequency spine; CC BY-SA 4.0 with attribution. |
+| CEFR-J + Octanove headwords | 8,845 loaded | Level/POS profile; CEFR-J citation required, Octanove CC BY-SA 4.0. |
+| UNPC EN–AR sentences | 999,981 | Formal reference only, not core learning examples. |
+| Audio sample batch | 5 clips | Pipeline proof; v1 audio is on demand, not pre-generated. |
 
-See `docs/STATUS.md` for the full audit and blockers, `docs/SOURCES.md` for
-licensing, and `docs/ARCHITECTURE.md` for backend/object-storage design.
+See `docs/STATUS.md`, `docs/SOURCES.md`, and `docs/ARCHITECTURE.md`.
 
 ## Layout
 
@@ -40,6 +63,11 @@ tests/                   unit tests
 
 ```bash
 python3 -m unittest discover -s tests -v
+
+# Rebuild + validate learning database v1 (uses local shards and the small
+# NGSL/CEFR profile CSVs in data/raw/open_profiles; no large downloads)
+python3 tools/build_learning_db.py
+python3 tools/validate_learning_db.py
 
 # Audit one legacy chunk (streaming, low memory)
 python3 tools/audit_legacy.py --kind sentences --parts 1
@@ -70,6 +98,7 @@ Public counters must always distinguish:
 - English records indexed vs. distinct English lemmas
 - lemmas with open-dictionary Arabic translations vs. machine-translated meanings
 - authentic parallel sentences vs. template-generated practice sentences
+- profile-assigned CEFR levels vs. heuristic level estimates
 - stored audio clips vs. sentences playable via on-demand TTS
 
 Never pad counts with duplicates or template permutations presented as

@@ -55,3 +55,22 @@ template, and audio categories separate.
 | LibriSpeech | Listening reference only | CC BY 4.0 audiobook speech; too long/formal for word pronunciation cards. |
 | FSRS | SRS state design | Open spaced-repetition approach; records are FSRS-compatible without copying Anki deck content. |
 | Duolingo/Babbel/Busuu/Memrise/Anki decks | Rejected as content sources | Proprietary or user-deck content; only general learning-design patterns (frequency order, context, retrieval, spacing, shadowing) were adopted. |
+
+
+## Used in v2 (2026-12-20)
+
+| Source | Use | License / attribution |
+| --- | --- | --- |
+| NGSL 1.2, NAWL 1.2, BSL 1.20, TSL 1.2, FEL 1.2, NDL 1.1, SUP | Frequency/academic/business/work/fitness/children spine + teaching forms | CC BY-SA 4.0, Browne/Culligan/Phillips, NGSL Project (newgeneralservicelist.com); verify FEL/NDL attribution on reuse |
+| CEFR-J 1.5 + Octanove C1/C2 | Level/POS A1-C2 | CEFR-J citation required (Tono Laboratory, TUFS); Octanove CC BY-SA 4.0 |
+| Tatoeba direct EN-AR pairs | 43,694 sentence cards; per-record owners/URLs | CC BY 2.0 FR (some CC0, treated conservatively as CC BY) |
+| Tatoeba audio metadata | 13,419 clips on 13,390 sentences | Per-clip license preserved; clips without explicit license excluded |
+| FreeDict eng-ara | Arabic glosses | GPL-2.0-or-later, Arabeyes.org; dictionary-unreviewed, license-separated |
+| Arabic WordNet v2 via OMW | Sense-linked Arabic lemmas | CC BY-SA 3.0 |
+| Open English WordNet 2025 | Definitions, synonyms, antonyms, derivations, hypernyms, pronunciation | CC BY 4.0; Princeton WordNet attribution also required |
+| CMU Pronouncing Dictionary | US IPA | BSD-style, Carnegie Mellon University |
+| Mozilla Common Voice | Not matched in v2 | CC0 dataset, but bulk distribution moved to Mozilla Data Collective 2025-10-31; no clips claimed |
+
+Benchmark note: elkhawagaenglish.com counters (+1,250 words with pronunciation
+on 2026-12-20) were used only as a size benchmark. No vocabulary, questions or
+content were copied or scraped.

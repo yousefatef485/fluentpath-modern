@@ -93,3 +93,18 @@ copying proprietary app content:
   content hash. LibriSpeech is only a long-form listening reference.
 - **Provenance in every record**: source, license, attribution, review
   status, and publishability travel with the data, not just the manifest.
+
+
+## Learning database v2 design
+
+V2 keeps v1 outputs untouched and adds versioned shards. Records are tiered
+**core / extended / quarantine** by explicit quality gates (see
+`docs/QUALITY_V2.md`): core words need a common Arabic sense, POS, IPA and a
+natural linked Tatoeba example; core sentences are direct EN-AR pairs of at
+most 12 words without proper-name or sensitive/specialist content flags.
+Quarantine and legacy-unverified shards are separate and publishable=false
+where provenance is unclear. SQLite FTS5 (`fluentpath-learning-v2.db`) indexes
+words and sentences; `learning-mobile-v2.json` is the compact mobile bundle
+(main words + core sentences + decks). Human audio is linked only where
+Tatoeba metadata gives an explicit reusable license; everything else carries
+on-demand TTS cache keys, never a claim that a clip exists.

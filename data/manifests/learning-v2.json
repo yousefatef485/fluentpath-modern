@@ -1,0 +1,214 @@
+{
+  "version": "learning-v2",
+  "generated": "2026-12-20",
+  "benchmark": {
+    "site": "elkhawagaenglish.com",
+    "checked": "2026-12-20",
+    "displayed_words_with_pronunciation": 1250,
+    "displayed_questions_exercises": 5500,
+    "displayed_listening_dialogues": 75,
+    "displayed_reading_episodes": 50,
+    "displayed_grammar_rules": 100,
+    "note": "Homepage counters only; no vocabulary/content copied or scraped.",
+    "fluentpath_v1_words": 2600,
+    "fluentpath_v2_core_words": 4230,
+    "fluentpath_v2_main_words": 9618,
+    "comparison": "V2 core alone exceeds the displayed 1,250-word benchmark; counts are quality-gated, not copied."
+  },
+  "counts": {
+    "words_main": 9618,
+    "words_core": 4230,
+    "words_extended": 5388,
+    "words_quarantine": 695,
+    "sentences_main": 43694,
+    "sentences_core": 24167,
+    "sentences_extended": 19527,
+    "sentences_quarantine": 310,
+    "legacy_unmatched_quarantine": 8,
+    "decks": 62,
+    "words_by_level": {
+      "A1": 1026,
+      "A2": 1193,
+      "B1": 2775,
+      "B2": 2968,
+      "C1": 866,
+      "C2": 790
+    },
+    "core_words_by_level": {
+      "A1": 944,
+      "A2": 937,
+      "B1": 1346,
+      "B2": 969,
+      "C1": 27,
+      "C2": 7
+    },
+    "sentences_by_level": {
+      "A1": 19379,
+      "A2": 17426,
+      "B1": 4871,
+      "B2": 2018
+    },
+    "words_by_topic": {
+      "daily_life": 377,
+      "travel": 390,
+      "work_business": 2601,
+      "school_academic": 352,
+      "health_fitness": 400,
+      "food_restaurant": 266,
+      "shopping_money": 226,
+      "technology": 171,
+      "family_relationships": 523,
+      "feelings_personality": 322,
+      "nature_environment": 293,
+      "home_housing": 251,
+      "time_calendar": 337,
+      "ielts_academic": 1076,
+      "communication": 504,
+      "transport": 366,
+      "clothes_appearance": 310,
+      "sports_leisure": 314
+    },
+    "core_sentences_by_topic": {
+      "daily_life": 1790,
+      "travel": 1239,
+      "work_business": 1077,
+      "school_academic": 1406,
+      "health_fitness": 1212,
+      "food_restaurant": 969,
+      "shopping_money": 699,
+      "technology": 534,
+      "family_relationships": 1909,
+      "feelings_personality": 1071,
+      "nature_environment": 946,
+      "home_housing": 1221,
+      "time_calendar": 1424,
+      "ielts_academic": 165,
+      "communication": 2285,
+      "transport": 1565,
+      "clothes_appearance": 999,
+      "sports_leisure": 1397
+    },
+    "words_with_examples": 4891,
+    "core_words_with_examples": 4230,
+    "words_with_ipa": 9404,
+    "words_with_synonyms": 7912,
+    "words_with_antonyms": 1942,
+    "words_with_collocations": 1761,
+    "sentences_with_human_audio": 13390,
+    "human_audio_clips": 13419,
+    "tatoeba_rejected_before_grouping": {}
+  },
+  "quality_gates": {
+    "core_word": "Core spine (curated/NGSL/CEFR A1-B2/top academic-business-work) + Arabic gloss quality >=70 + linked natural example + POS + IPA (or phrase/curated).",
+    "extended_word": "Useful profile/list/corpus vocabulary with readable Arabic gloss >=55; may lack example/IPA and is not presented as core.",
+    "quarantine": "Missing/ambiguous Arabic gloss, weak provenance, or failed sentence gate; separate shards, review_status set.",
+    "core_sentence": "Direct Tatoeba EN-AR pair, <=12 words, quality >=78, Arabic script present, no URL/long-number/repetitive filler.",
+    "extended_sentence": "Direct Tatoeba pair up to 20 words passing minimum gate."
+  },
+  "sources": [
+    {
+      "name": "NGSL 1.2 / NAWL 1.2 / BSL 1.20 / TSL 1.2 / FEL 1.2 / NDL 1.1 / SUP",
+      "license": "CC BY-SA 4.0 (NGSL Project lists; verify FEL/NDL attribution on reuse)",
+      "attribution": "Browne, Culligan & Phillips / NGSL Project, newgeneralservicelist.com"
+    },
+    {
+      "name": "CEFR-J Vocabulary Profile 1.5",
+      "license": "Citation required",
+      "attribution": "Tono Laboratory, Tokyo University of Foreign Studies"
+    },
+    {
+      "name": "Octanove Vocabulary Profile C1/C2 1.0",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Octanove Labs"
+    },
+    {
+      "name": "FreeDict eng-ara (Arabeyes.org)",
+      "license": "GPL-2.0-or-later",
+      "attribution": "FreeDict / Arabeyes.org; dictionary-unreviewed, license-separated"
+    },
+    {
+      "name": "Arabic WordNet v2 via Open Multilingual WordNet",
+      "license": "CC BY-SA 3.0",
+      "attribution": "Arabic WordNet / OMW; sense-linked Arabic lemmas"
+    },
+    {
+      "name": "Tatoeba direct EN-AR pairs and licensed audio metadata",
+      "license": "CC BY 2.0 FR (audio per-clip license preserved)",
+      "attribution": "Per-sentence owners and URLs stored in each record"
+    },
+    {
+      "name": "Open English WordNet 2025",
+      "license": "CC BY 4.0; Princeton WordNet attribution also required",
+      "attribution": "Open English WordNet; Princeton University WordNet"
+    },
+    {
+      "name": "CMU Pronouncing Dictionary",
+      "license": "BSD-style",
+      "attribution": "Carnegie Mellon University"
+    },
+    {
+      "name": "Common Voice",
+      "license": "CC0 dataset",
+      "attribution": "Mozilla Common Voice",
+      "status": "No clips claimed: bulk metadata distribution moved to Mozilla Data Collective 2025-10-31; exact-text matching not verified in v2."
+    }
+  ],
+  "outputs": {
+    "words": {
+      "path": "data/processed/learning-words-v2.jsonl.gz",
+      "records": 9618,
+      "bytes": 3547718,
+      "sha256": "34c19488ff98d0a5083414dda8f4403ebc0c34da97dcaf74ffcd32aeb64f6c5c"
+    },
+    "sentences": {
+      "path": "data/processed/learning-sentences-v2.jsonl.gz",
+      "records": 43694,
+      "bytes": 8095128,
+      "sha256": "ab2372e67bc21828c617fc1616f64986d331c7eb50e3c3a7a15d88c6bc70e78d"
+    },
+    "quarantine_words": {
+      "path": "data/processed/learning-words-quarantine-v2.jsonl.gz",
+      "records": 695,
+      "bytes": 138273,
+      "sha256": "b568c46ebb1d47e7b5f9e13c17ecf4f8eea0744b14ebbd9c12f9035b24e5f935"
+    },
+    "quarantine_sentences": {
+      "path": "data/processed/learning-sentences-quarantine-v2.jsonl.gz",
+      "records": 310,
+      "bytes": 100306,
+      "sha256": "97137eab7376fcdb9518130a2ed9d91fda2650388af589c836fa8c9c0090e6fa"
+    },
+    "legacy_unmatched": {
+      "path": "data/processed/learning-sentences-legacy-unverified-v2.jsonl.gz",
+      "records": 8,
+      "bytes": 2501,
+      "sha256": "dfcd56fa477606d2b485d4518e2bc18d8c04450573c30d7938f0defae705c9d1"
+    },
+    "decks": {
+      "path": "data/processed/learning-decks-v2.json",
+      "records": 62,
+      "bytes": 5981778,
+      "sha256": "f74d5b281afc7ecb53bcf074d1ce74dcd5afaad73519bc3eeb2c144813e55b89"
+    },
+    "sqlite": {
+      "path": "data/processed/fluentpath-learning-v2.db",
+      "records": 53374,
+      "bytes": 244236288,
+      "sha256": "a03ab0caf6c95627244b80143317209ffd63d091c0703e7a84a8c9b6ce3de06f"
+    },
+    "mobile": {
+      "path": "data/processed/learning-mobile-v2.json",
+      "records": 33785,
+      "bytes": 26243638,
+      "sha256": "96950f6a3242173f811b151ac10d1135b86eb740938546277df3ac94d1496ac8"
+    }
+  },
+  "limitations": [
+    "Arabic glosses are curated only for a small core; FreeDict/AWN senses remain unreviewed and can choose a non-primary sense.",
+    "Sentence levels/topics and some word levels are heuristic estimates, not certified CEFR.",
+    "Tatoeba is community-contributed; direct pairs and quality gates reduce but do not eliminate translation errors.",
+    "Human audio exists only where Tatoeba metadata gives an explicit reusable license; all other audio is on-demand TTS cache metadata, not stored clips.",
+    "Legacy unmatched sentences remain provenance-unverified and publishable=false."
+  ],
+  "rebuild": "python3 tools/build_learning_db_v2.py && python3 tools/validate_learning_db_v2.py"
+}

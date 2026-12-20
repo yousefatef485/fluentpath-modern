@@ -110,3 +110,22 @@ into a production product without checking their terms.
 5. **Provenance**: legacy "Authentic" sentences are likely Tatoeba-derived
    (CC BY 2.0 FR) but this is unverified; confirm before redistribution and
    restore attribution.
+
+
+## Learning database v2 (2026-12-20)
+
+- Quality-gated expansion built locally without overwriting v1/mobile v1.
+  Core words 4,230; extended 5,388; quarantined 695. Core sentences 24,167;
+  extended 19,527; quarantined 310; legacy unmatched quarantine 8 (the rest of
+  the legacy authentic shard matched direct Tatoeba pairs and gained
+  provenance/attribution).
+- Sources added: NGSL Project NAWL/BSL/TSL/FEL/NDL/SUP, Tatoeba direct EN-AR
+  pairs + licensed audio metadata (13,390 sentences / 13,419 clips), Arabic
+  WordNet v2 sense-linked glosses, Open English WordNet 2025
+  definitions/synonyms/antonyms/word family, CMUdict IPA (9,405 words).
+- Common Voice: no clips claimed; bulk metadata distribution moved to Mozilla
+  Data Collective on 2025-10-31 and exact-text matching was not verified.
+- Manual QA: stratified sample error rates and fixes in `docs/QUALITY_V2.md`.
+  Extended tier is not human-reviewed record by record and must be labelled.
+- Benchmark: elkhawagaenglish.com displayed +1,250 words with pronunciation on
+  2026-12-20; v2 core exceeds it without copying content.

@@ -7,3 +7,5 @@ data/processed/*.db
 !data/processed/.gitkeep
 .DS_Store
 data/processed/learning-decks-v1.json
+data/processed/learning-decks-v2.json
+data/processed/learning-mobile-v2.json

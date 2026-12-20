@@ -1,0 +1,1393 @@
+{
+  "version": "learning-v2",
+  "benchmark": {
+    "site": "elkhawagaenglish.com",
+    "checked": "2026-12-20",
+    "displayed_words_with_pronunciation": 1250,
+    "displayed_questions_exercises": 5500,
+    "displayed_listening_dialogues": 75,
+    "displayed_reading_episodes": 50,
+    "displayed_grammar_rules": 100,
+    "note": "Homepage counters only; no vocabulary/content copied or scraped.",
+    "fluentpath_v1_words": 2600,
+    "fluentpath_v2_core_words": 4230,
+    "fluentpath_v2_main_words": 9618,
+    "comparison": "V2 core alone exceeds the displayed 1,250-word benchmark; counts are quality-gated, not copied."
+  },
+  "counts": {
+    "words_main": 9618,
+    "words_core": 4230,
+    "words_extended": 5388,
+    "words_quarantine": 695,
+    "sentences_main": 43694,
+    "sentences_core": 24167,
+    "sentences_extended": 19527,
+    "sentences_quarantine": 310,
+    "legacy_unmatched_quarantine": 8,
+    "decks": 62,
+    "words_by_level": {
+      "A1": 1026,
+      "A2": 1193,
+      "B1": 2775,
+      "B2": 2968,
+      "C1": 866,
+      "C2": 790
+    },
+    "core_words_by_level": {
+      "A1": 944,
+      "A2": 937,
+      "B1": 1346,
+      "B2": 969,
+      "C1": 27,
+      "C2": 7
+    },
+    "sentences_by_level": {
+      "A1": 19379,
+      "A2": 17426,
+      "B1": 4871,
+      "B2": 2018
+    },
+    "words_by_topic": {
+      "daily_life": 377,
+      "travel": 390,
+      "work_business": 2601,
+      "school_academic": 352,
+      "health_fitness": 400,
+      "food_restaurant": 266,
+      "shopping_money": 226,
+      "technology": 171,
+      "family_relationships": 523,
+      "feelings_personality": 322,
+      "nature_environment": 293,
+      "home_housing": 251,
+      "time_calendar": 337,
+      "ielts_academic": 1076,
+      "communication": 504,
+      "transport": 366,
+      "clothes_appearance": 310,
+      "sports_leisure": 314
+    },
+    "core_sentences_by_topic": {
+      "daily_life": 1790,
+      "travel": 1239,
+      "work_business": 1077,
+      "school_academic": 1406,
+      "health_fitness": 1212,
+      "food_restaurant": 969,
+      "shopping_money": 699,
+      "technology": 534,
+      "family_relationships": 1909,
+      "feelings_personality": 1071,
+      "nature_environment": 946,
+      "home_housing": 1221,
+      "time_calendar": 1424,
+      "ielts_academic": 165,
+      "communication": 2285,
+      "transport": 1565,
+      "clothes_appearance": 999,
+      "sports_leisure": 1397
+    },
+    "words_with_examples": 4891,
+    "core_words_with_examples": 4230,
+    "words_with_ipa": 9404,
+    "words_with_synonyms": 7912,
+    "words_with_antonyms": 1942,
+    "words_with_collocations": 1761,
+    "sentences_with_human_audio": 13390,
+    "human_audio_clips": 13419,
+    "tatoeba_rejected_before_grouping": {}
+  },
+  "coverage_matrix": {
+    "A1": {
+      "words": 1026,
+      "core_words": 944,
+      "words_with_example_pct": 93.76,
+      "words_with_ipa_pct": 99.81,
+      "sentences": 19379,
+      "core_sentences": 11606
+    },
+    "A2": {
+      "words": 1193,
+      "core_words": 937,
+      "words_with_example_pct": 80.47,
+      "words_with_ipa_pct": 99.92,
+      "sentences": 17426,
+      "core_sentences": 9573
+    },
+    "B1": {
+      "words": 2775,
+      "core_words": 1346,
+      "words_with_example_pct": 52.9,
+      "words_with_ipa_pct": 99.64,
+      "sentences": 4871,
+      "core_sentences": 2517
+    },
+    "B2": {
+      "words": 2968,
+      "core_words": 969,
+      "words_with_example_pct": 42.69,
+      "words_with_ipa_pct": 97.88,
+      "sentences": 2018,
+      "core_sentences": 471
+    },
+    "C1": {
+      "words": 866,
+      "core_words": 27,
+      "words_with_example_pct": 18.36,
+      "words_with_ipa_pct": 94.0,
+      "sentences": 0,
+      "core_sentences": 0
+    },
+    "C2": {
+      "words": 790,
+      "core_words": 7,
+      "words_with_example_pct": 9.49,
+      "words_with_ipa_pct": 89.11,
+      "sentences": 0,
+      "core_sentences": 0
+    }
+  },
+  "quarantine_reasons_words": {
+    "missing_arabic": 688,
+    "no_linked_example": 578,
+    "no_ipa": 318,
+    "pos_unknown": 95,
+    "inflected_form_not_lemma": 2
+  },
+  "quarantine_reasons_sentences": {
+    "word_count_outside_range": 306,
+    "extended_length": 306,
+    "url_or_long_number": 8,
+    "missing_arabic": 4,
+    "unbalanced_punctuation": 2
+  },
+  "sampled_qa": {
+    "method": "Deterministic stratified sample by level (12 words + 12 core sentences per level where available); heuristic flags below, manual review recorded in docs/QUALITY_V2.md.",
+    "words": [
+      {
+        "lemma": "apple",
+        "translation_ar": "التّفّاحة",
+        "level": "A1",
+        "tier": "core",
+        "pos": "noun",
+        "ipa": "ˈæpəl",
+        "example": "They're eating apples.",
+        "issues": []
+      },
+      {
+        "lemma": "never",
+        "translation_ar": "أبدًا",
+        "level": "A1",
+        "tier": "core",
+        "pos": "adverb",
+        "ipa": "ˈnɛvɚ",
+        "example": "Never.",
+        "issues": []
+      },
+      {
+        "lemma": "each",
+        "translation_ar": "كلّ واحد على حدة",
+        "level": "A1",
+        "tier": "core",
+        "pos": "determiner",
+        "ipa": "ˈitʃ",
+        "example": "Let's help each other.",
+        "issues": []
+      },
+      {
+        "lemma": "language",
+        "translation_ar": "اللغة",
+        "level": "A1",
+        "tier": "core",
+        "pos": "noun",
+        "ipa": "ˈlæŋɡwədʒ",
+        "example": "I like languages!",
+        "issues": []
+      },
+      {
+        "lemma": "sandwich",
+        "translation_ar": "السندويتش",
+        "level": "A1",
+        "tier": "core",
+        "pos": "noun",
+        "ipa": "ˈsændwɪtʃ",
+        "example": "I dropped my sandwich.",
+        "issues": []
+      },
+      {
+        "lemma": "choose",
+        "translation_ar": "إختر",
+        "level": "A1",
+        "tier": "core",
+        "pos": "verb",
+        "ipa": "ˈtʃuz",
+        "example": "Choose one person.",
+        "issues": []
+      },
+      {
+        "lemma": "test",
+        "translation_ar": "الإختبار",
+        "level": "A1",
+        "tier": "core",
+        "pos": "noun",
+        "ipa": "ˈtɛst",
+        "example": "How was today's test?",
+        "issues": []
+      },
+      {
+        "lemma": "ear",
+        "translation_ar": "الأذن",
+        "level": "A1",
+        "tier": "core",
+        "pos": "noun",
+        "ipa": "ˈiɹ",
+        "example": "Rabbits have long ears.",
+        "issues": []
+      },
+      {
+        "lemma": "fever",
+        "translation_ar": "الحمّى",
+        "level": "A1",
+        "tier": "core",
+        "pos": "noun",
+        "ipa": "ˈfivɚ",
+        "example": "I have a fever.",
+        "issues": []
+      },
+      {
+        "lemma": "dear",
+        "translation_ar": "الغالي",
+        "level": "A1",
+        "tier": "core",
+        "pos": "adjective",
+        "ipa": "ˈdɪɹ",
+        "example": "With pleasure, my dear.",
+        "issues": []
+      },
+      {
+        "lemma": "coach",
+        "translation_ar": "الحافلة",
+        "level": "A1",
+        "tier": "core",
+        "pos": "noun",
+        "ipa": "ˈkoʊtʃ",
+        "example": "Who coaches the team?",
+        "issues": []
+      },
+      {
+        "lemma": "february",
+        "translation_ar": "فبراير/شباط",
+        "level": "A1",
+        "tier": "core",
+        "pos": "noun",
+        "ipa": "ˈfɛbjəˌwɛɹi",
+        "example": "I will have been studying English for five years next February.",
+        "issues": []
+      },
+      {
+        "lemma": "next",
+        "translation_ar": "التالي / القادم",
+        "level": "A2",
+        "tier": "core",
+        "pos": "adjective",
+        "ipa": "ˈnɛkst",
+        "example": "Come next year.",
+        "issues": []
+      },
+      {
+        "lemma": "secret",
+        "translation_ar": "السرّ",
+        "level": "A2",
+        "tier": "core",
+        "pos": "noun",
+        "ipa": "ˈsikɹət",
+        "example": "It's a secret.",
+        "issues": []
+      },
+      {
+        "lemma": "semester",
+        "translation_ar": "الفصل الدراسي",
+        "level": "A2",
+        "tier": "core",
+        "pos": "noun",
+        "ipa": "səˈmɛstɚ",
+        "example": "Second semester has ended.",
+        "issues": []
+      },
+      {
+        "lemma": "appointment",
+        "translation_ar": "الموعد",
+        "level": "A2",
+        "tier": "core",
+        "pos": "noun",
+        "ipa": "əˈpɔɪntmənt",
+        "example": "I have an appointment.",
+        "issues": []
+      },
+      {
+        "lemma": "weight",
+        "translation_ar": "الوزن",
+        "level": "A2",
+        "tier": "core",
+        "pos": "noun",
+        "ipa": "ˈweɪt",
+        "example": "Lose weight.",
+        "issues": []
+      },
+      {
+        "lemma": "skate",
+        "translation_ar": "الزلاجة",
+        "level": "A2",
+        "tier": "core",
+        "pos": "noun",
+        "ipa": "ˈskeɪt",
+        "example": "Can you skate?",
+        "issues": []
+      },
+      {
+        "lemma": "script",
+        "translation_ar": "المخطوطة",
+        "level": "A2",
+        "tier": "core",
+        "pos": "noun",
+        "ipa": "sˈkɹɪpt",
+        "example": "She writes in the Berber script.",
+        "issues": []
+      },
+      {
+        "lemma": "importance",
+        "translation_ar": "الأهمية",
+        "level": "A2",
+        "tier": "core",
+        "pos": "noun",
+        "ipa": "ˌɪˈmpɔɹtəns",
+        "example": "He emphasized the importance of peace.",
+        "issues": []
+      },
+      {
+        "lemma": "represent",
+        "translation_ar": "مثّل",
+        "level": "A2",
+        "tier": "core",
+        "pos": "verb",
+        "ipa": "ˌɹɛpɹɪˈzɛnt",
+        "example": "Together, you represent the harmony between tradition and progress.",
+        "issues": []
+      },
+      {
+        "lemma": "dam",
+        "translation_ar": "السدّ",
+        "level": "A2",
+        "tier": "core",
+        "pos": "noun",
+        "ipa": "ˈdæm",
+        "example": "Algeria needs large dams.",
+        "issues": []
+      },
+      {
+        "lemma": "globe",
+        "translation_ar": "الكرة الأرضية",
+        "level": "A2",
+        "tier": "extended",
+        "pos": "noun",
+        "ipa": "ˈɡloʊb",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "greatly",
+        "translation_ar": "كثيرا",
+        "level": "A2",
+        "tier": "extended",
+        "pos": "adverb",
+        "ipa": "ˈɡɹeɪtli",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "clinic",
+        "translation_ar": "العيادة",
+        "level": "B1",
+        "tier": "core",
+        "pos": "noun",
+        "ipa": "ˈklɪnɪk",
+        "example": "I'm calling the clinic.",
+        "issues": []
+      },
+      {
+        "lemma": "hire",
+        "translation_ar": "التأجير",
+        "level": "B1",
+        "tier": "core",
+        "pos": "verb",
+        "ipa": "ˈhaɪɚ",
+        "example": "Who hired you?",
+        "issues": []
+      },
+      {
+        "lemma": "swear",
+        "translation_ar": "أقسم",
+        "level": "B1",
+        "tier": "core",
+        "pos": "verb",
+        "ipa": "ˈswɛɹ",
+        "example": "I swear, nothing happened.",
+        "issues": []
+      },
+      {
+        "lemma": "throughout",
+        "translation_ar": "في كافة أنحاء",
+        "level": "B1",
+        "tier": "core",
+        "pos": "preposition",
+        "ipa": "θɹuˈaʊt",
+        "example": "It rained throughout the night.",
+        "issues": []
+      },
+      {
+        "lemma": "decrease",
+        "translation_ar": "النقصان",
+        "level": "B1",
+        "tier": "core",
+        "pos": "noun",
+        "ipa": "dɪˈkɹis",
+        "example": "Figs decrease the risk of osteoporosis.",
+        "issues": []
+      },
+      {
+        "lemma": "butcher",
+        "translation_ar": "الجزّار",
+        "level": "B1",
+        "tier": "core",
+        "pos": "noun",
+        "ipa": "ˈbʊtʃɚ",
+        "example": "I already went to the butcher's shop this morning.",
+        "issues": []
+      },
+      {
+        "lemma": "eventual",
+        "translation_ar": "نهائي",
+        "level": "B1",
+        "tier": "extended",
+        "pos": "adjective",
+        "ipa": "əˈvɛntʃuəl",
+        "example": "Police eventually came.",
+        "issues": []
+      },
+      {
+        "lemma": "rein",
+        "translation_ar": "الزمام",
+        "level": "B1",
+        "tier": "extended",
+        "pos": "verb",
+        "ipa": "ˈɹeɪn",
+        "example": "Try out my reins and my heart.",
+        "issues": []
+      },
+      {
+        "lemma": "fiduciary",
+        "translation_ar": "الوكيل",
+        "level": "B1",
+        "tier": "extended",
+        "pos": "adjective",
+        "ipa": "fəˈduʃiˌɛɹi",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "reflexive",
+        "translation_ar": "إنعكاسي",
+        "level": "B1",
+        "tier": "extended",
+        "pos": "adjective",
+        "ipa": "ɹəˈflɛksɪv",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "chuckle",
+        "translation_ar": "الضحكة الخافتة",
+        "level": "B1",
+        "tier": "extended",
+        "pos": "noun",
+        "ipa": "ˈtʃʌkəl",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "monthly",
+        "translation_ar": "شهريا",
+        "level": "B1",
+        "tier": "extended",
+        "pos": "adjective",
+        "ipa": "ˈmʌnθli",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "translation",
+        "translation_ar": "الترجمة",
+        "level": "B2",
+        "tier": "core",
+        "pos": "noun",
+        "ipa": "tɹænˈzleɪʃən",
+        "example": "Is this translation correct?",
+        "issues": []
+      },
+      {
+        "lemma": "lawn",
+        "translation_ar": "العشب",
+        "level": "B2",
+        "tier": "core",
+        "pos": "noun",
+        "ipa": "ˈlɔn",
+        "example": "The lawn needs to be watered.",
+        "issues": []
+      },
+      {
+        "lemma": "pee",
+        "translation_ar": "تبوّل",
+        "level": "B2",
+        "tier": "core",
+        "pos": "verb",
+        "ipa": "ˈpi",
+        "example": "The kid is peeing.",
+        "issues": []
+      },
+      {
+        "lemma": "blossom",
+        "translation_ar": "الزّهرة",
+        "level": "B2",
+        "tier": "core",
+        "pos": "noun",
+        "ipa": "ˈblɑsəm",
+        "example": "This little town will blossom.",
+        "issues": []
+      },
+      {
+        "lemma": "coordinate",
+        "translation_ar": "الإحداثي",
+        "level": "B2",
+        "tier": "extended",
+        "pos": "verb",
+        "ipa": "koʊˈɔɹdənət",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "ideally",
+        "translation_ar": "مثاليا",
+        "level": "B2",
+        "tier": "extended",
+        "pos": "adverb",
+        "ipa": "aɪˈdili",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "curs",
+        "translation_ar": "الأوغاد",
+        "level": "B2",
+        "tier": "extended",
+        "pos": "",
+        "ipa": "",
+        "example": "Why are you cursing?",
+        "issues": [
+          "no_ipa",
+          "pos_unknown"
+        ]
+      },
+      {
+        "lemma": "impulse",
+        "translation_ar": "قوّة الدفع",
+        "level": "B2",
+        "tier": "extended",
+        "pos": "noun",
+        "ipa": "ˈɪmpəls",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "attractiveness",
+        "translation_ar": "الجاذبيّة",
+        "level": "B2",
+        "tier": "extended",
+        "pos": "noun",
+        "ipa": "əˈtɹæktɪvnəs",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "evidently",
+        "translation_ar": "من الواضح",
+        "level": "B2",
+        "tier": "extended",
+        "pos": "adverb",
+        "ipa": "ˈɛvədəntli",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "mortal",
+        "translation_ar": "الإنسان",
+        "level": "B2",
+        "tier": "extended",
+        "pos": "adjective",
+        "ipa": "ˈmɔɹtəl",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "scramble",
+        "translation_ar": "الصراع",
+        "level": "B2",
+        "tier": "extended",
+        "pos": "verb",
+        "ipa": "sˈkɹæmbəl",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "comply",
+        "translation_ar": "يمتثل / يلتزم",
+        "level": "C1",
+        "tier": "core",
+        "pos": "verb",
+        "ipa": "kəmˈplaɪ",
+        "example": "The soldiers complied.",
+        "issues": []
+      },
+      {
+        "lemma": "scenario",
+        "translation_ar": "السيناريو",
+        "level": "C1",
+        "tier": "extended",
+        "pos": "noun",
+        "ipa": "sɪˈnɛɹioʊ",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "itinerary",
+        "translation_ar": "مخطّط الرحلة",
+        "level": "C1",
+        "tier": "extended",
+        "pos": "noun",
+        "ipa": "aɪˈtɪnɚˌɛɹi",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "daydream",
+        "translation_ar": "حلم اليقظة",
+        "level": "C1",
+        "tier": "extended",
+        "pos": "noun",
+        "ipa": "ˈdeɪˌdɹim",
+        "example": "Ziri started daydreaming.",
+        "issues": []
+      },
+      {
+        "lemma": "altruistic",
+        "translation_ar": "إيثاري / غير أناني",
+        "level": "C1",
+        "tier": "extended",
+        "pos": "adjective",
+        "ipa": "ˌɔltɹuˈɪstɪk",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "concur",
+        "translation_ar": "يوافق / يتفق",
+        "level": "C1",
+        "tier": "extended",
+        "pos": "verb",
+        "ipa": "kəˈnkɝ",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "eclectically",
+        "translation_ar": "بشكل إنتقائي",
+        "level": "C1",
+        "tier": "extended",
+        "pos": "adverb",
+        "ipa": "",
+        "example": "",
+        "issues": [
+          "no_ipa",
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "gush",
+        "translation_ar": "الدفق",
+        "level": "C1",
+        "tier": "extended",
+        "pos": "verb",
+        "ipa": "ˈɡʌʃ",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "lavatory",
+        "translation_ar": "المرحاض",
+        "level": "C1",
+        "tier": "extended",
+        "pos": "noun",
+        "ipa": "ˈlævəˌtɔɹi",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "ploy",
+        "translation_ar": "الذريعة",
+        "level": "C1",
+        "tier": "extended",
+        "pos": "noun",
+        "ipa": "ˈplɔɪ",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "rudiments",
+        "translation_ar": "الأساسيات",
+        "level": "C1",
+        "tier": "extended",
+        "pos": "noun",
+        "ipa": "ˈɹudɪmənts",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "tactfully",
+        "translation_ar": "بلباقة",
+        "level": "C1",
+        "tier": "extended",
+        "pos": "adverb",
+        "ipa": "ˈtæktfəli",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "commodity",
+        "translation_ar": "السلعة",
+        "level": "C2",
+        "tier": "core",
+        "pos": "noun",
+        "ipa": "kəˈmɑdəti",
+        "example": "Algeria can export many commodities.",
+        "issues": []
+      },
+      {
+        "lemma": "slab",
+        "translation_ar": "الكتلة",
+        "level": "C2",
+        "tier": "extended",
+        "pos": "noun",
+        "ipa": "ˈslæb",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "abhorrent",
+        "translation_ar": "ممقوت؛ كريه؛ مشمئز",
+        "level": "C2",
+        "tier": "extended",
+        "pos": "adjective",
+        "ipa": "æˈbhɔɹənt",
+        "example": "",
+        "issues": [
+          "multiple_senses",
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "belligerence",
+        "translation_ar": "العدوانيّة",
+        "level": "C2",
+        "tier": "extended",
+        "pos": "noun",
+        "ipa": "bəˈlɪdʒɚəns",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "cordon",
+        "translation_ar": "طوق / حاجز",
+        "level": "C2",
+        "tier": "extended",
+        "pos": "noun",
+        "ipa": "ˈkɔɹdən",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "emulation",
+        "translation_ar": "المحاكاة",
+        "level": "C2",
+        "tier": "extended",
+        "pos": "noun",
+        "ipa": "ˌɛmjəˈleɪʃən",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "haughtily",
+        "translation_ar": "بغطرسة",
+        "level": "C2",
+        "tier": "extended",
+        "pos": "adverb",
+        "ipa": "ˈhɔtɪli",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "instantaneously",
+        "translation_ar": "بشكل آني",
+        "level": "C2",
+        "tier": "extended",
+        "pos": "adverb",
+        "ipa": "ˌɪnstəˈntæniəsli",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "methodologically",
+        "translation_ar": "استنادًا إلى علم المنهج",
+        "level": "C2",
+        "tier": "extended",
+        "pos": "adverb",
+        "ipa": "",
+        "example": "",
+        "issues": [
+          "no_ipa",
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "ponderously",
+        "translation_ar": "بشكل ثقيل",
+        "level": "C2",
+        "tier": "extended",
+        "pos": "adverb",
+        "ipa": "",
+        "example": "",
+        "issues": [
+          "no_ipa",
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "revulsion",
+        "translation_ar": "الإشمئزاز",
+        "level": "C2",
+        "tier": "extended",
+        "pos": "noun",
+        "ipa": "ɹɪˈvʌlʃən",
+        "example": "",
+        "issues": [
+          "no_linked_example"
+        ]
+      },
+      {
+        "lemma": "taciturnity",
+        "translation_ar": "قلة الكلام / الصمت",
+        "level": "C2",
+        "tier": "extended",
+        "pos": "noun",
+        "ipa": "",
+        "example": "",
+        "issues": [
+          "no_ipa",
+          "no_linked_example"
+        ]
+      }
+    ],
+    "sentences": [
+      {
+        "en": "Action!",
+        "ar": "حركة",
+        "level": "A1",
+        "topics": [],
+        "issues": []
+      },
+      {
+        "en": "Can you come?",
+        "ar": "أيمكنك المجيء؟",
+        "level": "A1",
+        "topics": [],
+        "issues": []
+      },
+      {
+        "en": "Where am I?",
+        "ar": "أين أنا؟",
+        "level": "A1",
+        "topics": [],
+        "issues": []
+      },
+      {
+        "en": "She lost money.",
+        "ar": "خسرت مالا.",
+        "level": "A1",
+        "topics": [
+          "shopping_money",
+          "work_business"
+        ],
+        "issues": []
+      },
+      {
+        "en": "He will not go.",
+        "ar": "لن يذهب.",
+        "level": "A1",
+        "topics": [],
+        "issues": []
+      },
+      {
+        "en": "Please sing a song.",
+        "ar": "من فضلك، غنّ أغنية.",
+        "level": "A1",
+        "topics": [
+          "sports_leisure"
+        ],
+        "issues": []
+      },
+      {
+        "en": "Aart is still racist.",
+        "ar": "لا يزال آرت عنصريّا.",
+        "level": "A1",
+        "topics": [],
+        "issues": []
+      },
+      {
+        "en": "I'm not a dog.",
+        "ar": "لَستُ كلباً.",
+        "level": "A1",
+        "topics": [
+          "nature_environment"
+        ],
+        "issues": []
+      },
+      {
+        "en": "What an amazing goal!",
+        "ar": "هدف رائع!",
+        "level": "A1",
+        "topics": [],
+        "issues": []
+      },
+      {
+        "en": "Leave the rest to me.",
+        "ar": "اترك الباقي لي.",
+        "level": "A1",
+        "topics": [],
+        "issues": []
+      },
+      {
+        "en": "He is not a smoker.",
+        "ar": "إنه ليس مدخنا.",
+        "level": "A1",
+        "topics": [],
+        "issues": []
+      },
+      {
+        "en": "Did you enjoy the party yesterday?",
+        "ar": "هل استمتعت بالحفلة بالأمس؟",
+        "level": "A1",
+        "topics": [
+          "daily_life",
+          "sports_leisure",
+          "time_calendar"
+        ],
+        "issues": []
+      },
+      {
+        "en": "Cheers!",
+        "ar": "في صحتك.",
+        "level": "A2",
+        "topics": [],
+        "issues": []
+      },
+      {
+        "en": "I apologise for that.",
+        "ar": "أعتذر عمّا حصل.",
+        "level": "A2",
+        "topics": [],
+        "issues": []
+      },
+      {
+        "en": "She is fond of animals.",
+        "ar": "هي تحب الحيوانات.",
+        "level": "A2",
+        "topics": [
+          "nature_environment"
+        ],
+        "issues": []
+      },
+      {
+        "en": "He stopped in the hallway.",
+        "ar": "وقف في الرواق.",
+        "level": "A2",
+        "topics": [
+          "transport"
+        ],
+        "issues": []
+      },
+      {
+        "en": "The windows are all closed.",
+        "ar": "جميع النوافذ مغلقة.",
+        "level": "A2",
+        "topics": [
+          "daily_life",
+          "home_housing"
+        ],
+        "issues": []
+      },
+      {
+        "en": "Is that a picture of me?",
+        "ar": "هل تلك صورةٌ لي؟",
+        "level": "A2",
+        "topics": [],
+        "issues": []
+      },
+      {
+        "en": "Don't forget the little blue pills.",
+        "ar": "لا تنسَ الأقراص الزّرقاء الصّغيرة.",
+        "level": "A2",
+        "topics": [],
+        "issues": []
+      },
+      {
+        "en": "She set fire to a tent.",
+        "ar": "أبرمت النار لإحدى الخيام.",
+        "level": "A2",
+        "topics": [],
+        "issues": []
+      },
+      {
+        "en": "How did you get to know her?",
+        "ar": "كيف تعرفت عليها؟",
+        "level": "A2",
+        "topics": [],
+        "issues": []
+      },
+      {
+        "en": "Where can I pick up my ticket?",
+        "ar": "أين يمكنني إستلام تذكرتي؟",
+        "level": "A2",
+        "topics": [
+          "transport",
+          "travel"
+        ],
+        "issues": []
+      },
+      {
+        "en": "Sami's accomplices also joined him in prison.",
+        "ar": "انضمّ شركاء سامي في الجريمة إليه في السّجن.",
+        "level": "A2",
+        "topics": [],
+        "issues": []
+      },
+      {
+        "en": "I want to answer the last question first.",
+        "ar": "أريد الإجابةَ على السؤال الأخير أولاً.",
+        "level": "A2",
+        "topics": [
+          "communication",
+          "school_academic"
+        ],
+        "issues": []
+      },
+      {
+        "en": "Faster, higher, stronger.",
+        "ar": "أسرع، وأعلى، وأقوى.",
+        "level": "B1",
+        "topics": [],
+        "issues": []
+      },
+      {
+        "en": "Driving in the dark feels like flying!",
+        "ar": "عندما تسوق في الظلام تحس و كأنك تحلق في السماء.",
+        "level": "B1",
+        "topics": [
+          "feelings_personality",
+          "transport",
+          "travel"
+        ],
+        "issues": []
+      },
+      {
+        "en": "I replied automatically when I heard my name.",
+        "ar": "أجبته تلقائياً عندما سمعت اسمي.",
+        "level": "B1",
+        "topics": [
+          "communication"
+        ],
+        "issues": []
+      },
+      {
+        "en": "Do not forget that I am a man.",
+        "ar": "لا تنس أنّني رجل.",
+        "level": "B1",
+        "topics": [
+          "family_relationships"
+        ],
+        "issues": []
+      },
+      {
+        "en": "Sinus infection is a nuisance to most people.",
+        "ar": "التهاب الجيوب الأنفية مصدر إزعاج لمعظم الناس.",
+        "level": "B1",
+        "topics": [
+          "family_relationships"
+        ],
+        "issues": []
+      },
+      {
+        "en": "I admitted I was the one who'd done that.",
+        "ar": "اعترفت أنني كنت من فعل ذلك.",
+        "level": "B1",
+        "topics": [],
+        "issues": []
+      },
+      {
+        "en": "Waking up is the opposite of going to sleep.",
+        "ar": "الإستيقاظ هو عكس النوم.",
+        "level": "B1",
+        "topics": [
+          "daily_life",
+          "health_fitness"
+        ],
+        "issues": []
+      },
+      {
+        "en": "I can't stay in bed for the entire pregnancy.",
+        "ar": "لا يمكنني أن أبقى في السّرير طيلة مدّة هذا الحمل.",
+        "level": "B1",
+        "topics": [
+          "home_housing"
+        ],
+        "issues": []
+      },
+      {
+        "en": "The office for disease control reported a 10 percent spread.",
+        "ar": "أفاد مكتب مكافحة الأمراض انتشار نسبة 10 في المئة.",
+        "level": "B1",
+        "topics": [
+          "work_business"
+        ],
+        "issues": []
+      },
+      {
+        "en": "I notice the sale prices are written in red ink.",
+        "ar": "أرى أن أسعار البيع مكتوبة بالحبر الأحمر.",
+        "level": "B1",
+        "topics": [
+          "communication",
+          "shopping_money",
+          "work_business"
+        ],
+        "issues": []
+      },
+      {
+        "en": "I just found out that my wife cheated on me.",
+        "ar": "اكتشفت للتو أن زوجتي قد خانتني.",
+        "level": "B1",
+        "topics": [
+          "family_relationships"
+        ],
+        "issues": []
+      },
+      {
+        "en": "What means of transport did you use to get here?",
+        "ar": "بأي وسيلة مواصلات أتيت إلى هنا؟",
+        "level": "B1",
+        "topics": [
+          "communication"
+        ],
+        "issues": []
+      },
+      {
+        "en": "Are you seriously thinking about buying that old car?",
+        "ar": "هل أنت تفكر جديا في شراء هذه السيارة القديمة؟",
+        "level": "B2",
+        "topics": [
+          "clothes_appearance",
+          "feelings_personality",
+          "shopping_money",
+          "transport",
+          "work_business"
+        ],
+        "issues": []
+      },
+      {
+        "en": "He made me so angry that I got a headache.",
+        "ar": "أغضبني كثيرًا لدرجة أنني أُصبت بالصداع.",
+        "level": "B2",
+        "topics": [
+          "feelings_personality"
+        ],
+        "issues": []
+      },
+      {
+        "en": "When a friend comes from afar, is that not delightful?",
+        "ar": "أليس من دواعي السرور أن يأتي صديق من بعيد؟",
+        "level": "B2",
+        "topics": [
+          "family_relationships",
+          "sports_leisure"
+        ],
+        "issues": []
+      },
+      {
+        "en": "The party that we've been invited to is tomorrow, not today.",
+        "ar": "الحفلة التي دُعينا إليها ستكون غدا، ليس اليوم.",
+        "level": "B2",
+        "topics": [
+          "daily_life",
+          "sports_leisure",
+          "time_calendar"
+        ],
+        "issues": []
+      },
+      {
+        "en": "He got an overwhelming urge to punch someone in the face.",
+        "ar": "كان توم وماري مخطوبين لمدة ثلاثة أشهر قبل أن يتزوجا.",
+        "level": "B2",
+        "topics": [
+          "clothes_appearance"
+        ],
+        "issues": []
+      },
+      {
+        "en": "It took me ten minutes to walk to the metro station.",
+        "ar": "استغرقني المشي إلى محطة المترو -قطار الأنفاق- عشرة دقائق.",
+        "level": "B2",
+        "topics": [
+          "health_fitness",
+          "time_calendar",
+          "transport",
+          "travel"
+        ],
+        "issues": []
+      },
+      {
+        "en": "The exact same thing happened to my friend a week later!",
+        "ar": "الأمر عينه حصل لصديق لي بعد أسبوع!",
+        "level": "B2",
+        "topics": [
+          "family_relationships",
+          "sports_leisure",
+          "time_calendar"
+        ],
+        "issues": []
+      },
+      {
+        "en": "You may rest assured that we shall do all we can.",
+        "ar": "كن مطمئنا و اعلم أننا سنقوم بكل ما بوسعنا.",
+        "level": "B2",
+        "topics": [],
+        "issues": []
+      },
+      {
+        "en": "When I hear this song, I think of you, and miss you.",
+        "ar": "حين أسمع هذه الأغنية، فإنني أفكر بك، وأفتقدك.",
+        "level": "B2",
+        "topics": [
+          "communication"
+        ],
+        "issues": []
+      },
+      {
+        "en": "He gave me chapter and verse on how bears pass the winter.",
+        "ar": "اعطاني معلومات دقيقة عن كيفية اجتياز الدببة لموسم الشتاء .",
+        "level": "B2",
+        "topics": [],
+        "issues": []
+      },
+      {
+        "en": "In times of drought, there is lack of water in our villages.",
+        "ar": "في أوقات الجفاف، يقل الماء في قرانا.",
+        "level": "B2",
+        "topics": [
+          "food_restaurant",
+          "health_fitness"
+        ],
+        "issues": []
+      },
+      {
+        "en": "The road dipped into a valley, then swept up over a hill.",
+        "ar": "الطريق انخفض الى وادٍ، من ثم ارتد ارتفاعاً الى اعلى التلة.",
+        "level": "B2",
+        "topics": [
+          "transport",
+          "travel"
+        ],
+        "issues": []
+      }
+    ]
+  },
+  "known_gaps": [
+    "Arabic glosses are curated only for a small core; FreeDict/AWN senses remain unreviewed and can choose a non-primary sense.",
+    "Sentence levels/topics and some word levels are heuristic estimates, not certified CEFR.",
+    "Tatoeba is community-contributed; direct pairs and quality gates reduce but do not eliminate translation errors.",
+    "Human audio exists only where Tatoeba metadata gives an explicit reusable license; all other audio is on-demand TTS cache metadata, not stored clips.",
+    "Legacy unmatched sentences remain provenance-unverified and publishable=false."
+  ]
+}

@@ -31,6 +31,37 @@ estimates. FreeDict meanings are dictionary-unreviewed. Legacy sentences are
 provenance-unverified and marked **personal-learning/review only, not
 publishable as-is**. UNPC formal sentences are excluded from core examples.
 
+
+### Learning database v2 (quality-gated expansion)
+
+Overall quality is the priority: **core** records must pass explicit gates
+(common Arabic sense, POS, IPA, natural linked example, clear provenance);
+uncertain records are quarantined in separate shards, never presented as core.
+See `docs/QUALITY_V2.md` for gates, coverage matrix and sampled manual QA.
+
+| Dataset | Count | Notes |
+| --- | ---: | --- |
+| Core words/phrases | 4,230 | NGSL/CEFR A1-B2 + top academic/business/work spine; all have examples, POS and IPA (or phrase/curated). |
+| Extended words | 5,388 | Full NGSL/NAWL/BSL/TSL/FEL/NDL + CEFR A1-C2 spine and frequent Tatoeba lemmas with readable Arabic glosses. |
+| Quarantined words | 695 | Missing/ambiguous Arabic sense or inflected form; review queue only. |
+| Core sentence cards | 24,167 | Direct Tatoeba EN-AR pairs, <=12 words, no proper-name/sensitive-content flags. |
+| Extended sentence cards | 19,527 | Direct Tatoeba pairs up to 20 words or with content flags. |
+| Sentences with licensed human audio | 13,390 | Tatoeba clips with explicit reusable license metadata; other audio is on-demand TTS metadata. |
+| Study decks | 62 | Starter 30-5000, core/extended, A1-C2, 18 topics, NGSL/NAWL/BSL/TSL/FEL/NDL, phrases/collocations, human-audio sentences. |
+
+Benchmark (2026-12-20): elkhawagaenglish.com displayed **+1,250 words with
+pronunciation** (+5,500 questions/exercises, 75 listening dialogues, 50 reading
+episodes, +100 grammar rules). Fluentpath v1 already had 2,600 words/phrases;
+v2 core alone (4,230) exceeds the displayed benchmark. No benchmark content was
+copied or scraped; open sources only.
+
+Outputs are versioned and do not overwrite v1: `learning-words-v2.jsonl.gz`,
+`learning-sentences-v2.jsonl.gz`, quarantine/legacy shards,
+`learning-decks-v2.json`, `learning-mobile-v2.json`, and
+`fluentpath-learning-v2.db` in `data/processed/`; manifests in
+`data/manifests/learning-v2.json` and `data/manifests/quality-v2.json`.
+Rebuild/validate: `python3 tools/build_learning_db_v2.py && python3 tools/validate_learning_db_v2.py`.
+
 ### Source shards behind v1
 
 | Dataset | Verified count | Notes |

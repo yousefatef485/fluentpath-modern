@@ -74,3 +74,16 @@ template, and audio categories separate.
 Benchmark note: elkhawagaenglish.com counters (+1,250 words with pronunciation
 on 2026-12-20) were used only as a size benchmark. No vocabulary, questions or
 content were copied or scraped.
+
+## Used in v3 (2026-12-20)
+
+| Source | Use | License / attribution |
+| --- | --- | --- |
+| Wiktionary via Kaikki/Wiktextract (per-POS JSONL: phrase, proverb, prep_phrase, verb) | 6,894 idioms/phrases/proverbs/phrasal verbs with English gloss, example, IPA; Arabic where present (13) | CC BY-SA 4.0; Wiktionary contributors, kaikki.org. Share-alike shard, dictionary-unreviewed |
+| UNPC via OPUS (local shard) | 20,000 short formal/academic EN-AR sentences, gated from 56,284 candidates | Public domain with United Nations acknowledgement (Ziemski et al., LREC 2016) |
+| Wikibooks "English Grammar" | 17 grammar reference lessons | CC BY-SA 4.0; Wikibooks contributors. "English in Use" rejected: archaic style |
+| Aesop's Fables, Project Gutenberg #21 (Townsend translation) | 60 short graded-reading fables | Public domain |
+| Open English WordNet 2025 (synset examples) | 9,893 examples for 6,841 v2 lemmas, stem-verified | CC BY 4.0 + Princeton WordNet attribution |
+| Tatoeba | No new pairs: all 48,813 direct EN-AR pairs already used in v2 | CC BY 2.0 FR |
+| Common Voice / LibriSpeech | No clips claimed; exact-text matching unverified / long-form only | CC0 / CC BY 4.0 |
+| ConceptNet, wordfreq, SCOWL | Evaluated, skipped: noisy triples / NGSL already covers frequency / low learner value | — |

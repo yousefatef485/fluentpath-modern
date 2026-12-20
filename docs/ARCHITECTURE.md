@@ -108,3 +108,14 @@ words and sentences; `learning-mobile-v2.json` is the compact mobile bundle
 (main words + core sentences + decks). Human audio is linked only where
 Tatoeba metadata gives an explicit reusable license; everything else carries
 on-demand TTS cache keys, never a claim that a clip exists.
+
+## Learning database v3 design
+
+V3 adds license-separated collections beside v2 rather than merging into core:
+idioms/phrasal verbs (CC BY-SA share-alike), a labeled formal/academic
+sentence tier (UNPC public domain), grammar reference (CC BY-SA), public-
+domain graded reading, and WordNet example enrichment (CC BY). Compact gzip
+chunks in `data/processed/mobile-v3/` (~2.24 MB) are lazy-loaded and added to
+the offline cache pack; each record carries source/license/attribution/
+review_status. Counters keep core, extended, dictionary, idiom, formal,
+grammar and reading categories separate.

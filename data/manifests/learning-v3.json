@@ -1,0 +1,68 @@
+{
+  "version": "learning-v3",
+  "collections": {
+    "idioms_phrasal_proverbs": {
+      "count": 6894,
+      "by_kind": {
+        "idiom": 2617,
+        "phrasal_verb": 1324,
+        "phrase": 2116,
+        "proverb": 837
+      },
+      "by_level": {
+        "B1": 2450,
+        "B2": 2939,
+        "C1": 1505
+      },
+      "with_arabic": 13,
+      "with_example": 4153,
+      "quarantined_sampled": 5000,
+      "source": "Wiktionary via Kaikki/Wiktextract",
+      "license": "CC BY-SA 4.0"
+    },
+    "formal_sentences": {
+      "count": 20000,
+      "candidates_before_cap": 53183,
+      "by_level": {
+        "B2": 20000
+      },
+      "source": "UNPC via OPUS",
+      "license": "Public domain with UN acknowledgement"
+    },
+    "grammar_reference": {
+      "count": 17,
+      "source": "Wikibooks English Grammar",
+      "license": "CC BY-SA 4.0"
+    },
+    "graded_reading": {
+      "count": 60,
+      "by_level": {
+        "B2": 59,
+        "B1": 1
+      },
+      "source": "Aesop's Fables, Project Gutenberg #21",
+      "license": "Public domain"
+    },
+    "wordnet_examples": {
+      "count": 9893,
+      "lemmas": 6040,
+      "source": "Open English WordNet 2025",
+      "license": "CC BY 4.0"
+    }
+  },
+  "existing_searchable_words_before_v3": 87489,
+  "mobile_chunks_bytes": {
+    "idioms.json.gz": 531203,
+    "formal-1.json.gz": 626445,
+    "formal-2.json.gz": 732812,
+    "grammar.json.gz": 10811,
+    "reading.json.gz": 15449,
+    "wordnet-examples.json.gz": 328194
+  },
+  "mobile_total_bytes": 2244914,
+  "notes": [
+    "Tatoeba EN-AR exhausted by v2: all 48,813 direct pairs already used.",
+    "Idioms have English glosses; Arabic only where Wiktionary provides it.",
+    "Formal tier is UN register, labeled formal/academic, not conversational core."
+  ]
+}

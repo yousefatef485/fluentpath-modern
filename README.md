@@ -122,6 +122,18 @@ python3 tools/import_parallel.py \
 python3 tools/audio_sample.py
 ```
 
+### Learning database v3 (global open sources)
+
+Collected only from legally reusable open sources (no proprietary scraping):
+6,894 idioms/phrases/proverbs/phrasal verbs (Wiktionary via Kaikki,
+CC BY-SA; English gloss + example, Arabic where available), 20,000
+formal/academic sentences (UNPC, public domain, labeled formal tier),
+17 grammar lessons (Wikibooks, CC BY-SA), 60 Aesop reading fables
+(Project Gutenberg, public domain), and 9,893 WordNet examples
+(CC BY 4.0). Mobile chunks: `data/processed/mobile-v3/` (~2.24 MB gzip,
+offline-cacheable). See `docs/QUALITY_V3.md` for gates, QA and limitations;
+manifest `data/manifests/learning-v3.json`.
+
 ## Counting rules
 
 Public counters must always distinguish:

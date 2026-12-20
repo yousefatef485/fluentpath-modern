@@ -129,3 +129,19 @@ into a production product without checking their terms.
   Extended tier is not human-reviewed record by record and must be labelled.
 - Benchmark: elkhawagaenglish.com displayed +1,250 words with pronunciation on
   2026-12-20; v2 core exceeds it without copying content.
+
+## Learning database v3 (global open sources, 2026-12-20)
+
+- Added without overwriting v1/v2/offline-dict: 6,894 idioms/phrases/
+  proverbs/phrasal verbs (Kaikki/Wiktionary CC BY-SA, English gloss+example,
+  Arabic only 13), 20,000 formal/academic UNPC sentences (public domain,
+  labeled formal tier), 17 Wikibooks grammar lessons (CC BY-SA), 60 Aesop
+  graded-reading fables (Gutenberg, public domain), 9,893 WordNet examples
+  for 6,841 v2 lemmas (CC BY 4.0). Mobile chunks in
+  `data/processed/mobile-v3/` total ~2.24 MB gzip for offline cache.
+- Tatoeba EN-AR is exhausted by v2; no proprietary site content was copied.
+- Gates, sampled QA error rates, rejections and limitations:
+  `docs/QUALITY_V3.md`. Manifest: `data/manifests/learning-v3.json`.
+  Rebuild: `python3 tools/build_learning_db_v3.py` (needs Kaikki per-POS
+  files in `data/raw/kaikki/`), validate:
+  `python3 tools/validate_learning_db_v3.py`.
